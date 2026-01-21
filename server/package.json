@@ -1,0 +1,63 @@
+{
+    "name": "job-importer-server",
+    "version": "1.0.0",
+    "description": "Scalable Job Importer with Queue Processing & History Tracking",
+    "main": "dist/app.js",
+    "scripts": {
+        "dev": "ts-node-dev --respawn --transpile-only src/app.ts",
+        "build": "tsc",
+        "start": "node dist/app.js",
+        "worker": "ts-node-dev --respawn --transpile-only src/workers/index.ts",
+        "worker:prod": "node dist/workers/index.js",
+        "lint": "eslint src/**/*.ts",
+        "test": "jest"
+    },
+    "keywords": [
+        "job-importer",
+        "bullmq",
+        "queue",
+        "mongodb",
+        "redis"
+    ],
+    "author": "",
+    "license": "MIT",
+    "dependencies": {
+        "axios": "^1.6.7",
+        "bcryptjs": "^3.0.3",
+        "bullmq": "^5.1.0",
+        "compression": "^1.8.1",
+        "cors": "^2.8.5",
+        "dotenv": "^16.4.1",
+        "express": "^4.18.2",
+        "express-rate-limit": "^8.2.1",
+        "helmet": "^7.1.0",
+        "ioredis": "^5.3.2",
+        "jsonwebtoken": "^9.0.3",
+        "mongoose": "^8.1.1",
+        "morgan": "^1.10.0",
+        "node-cron": "^3.0.3",
+        "swagger-jsdoc": "^6.2.8",
+        "swagger-ui-express": "^5.0.1",
+        "winston": "^3.11.0",
+        "xml2js": "^0.6.2",
+        "zod": "^3.22.4"
+    },
+    "devDependencies": {
+        "@types/bcryptjs": "^2.4.6",
+        "@types/compression": "^1.8.1",
+        "@types/cors": "^2.8.17",
+        "@types/express": "^4.17.21",
+        "@types/jsonwebtoken": "^9.0.10",
+        "@types/morgan": "^1.9.9",
+        "@types/node": "^20.11.16",
+        "@types/node-cron": "^3.0.11",
+        "@types/swagger-jsdoc": "^6.0.4",
+        "@types/swagger-ui-express": "^4.1.8",
+        "@types/xml2js": "^0.4.14",
+        "ts-node-dev": "^2.0.0",
+        "typescript": "^5.3.3"
+    },
+    "engines": {
+        "node": ">=18.0.0"
+    }
+}
